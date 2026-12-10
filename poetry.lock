@@ -591,14 +591,14 @@ testutils = ["gitpython (>3)"]
 
 [[package]]
 name = "reportlab"
-version = "5.1.2"
+version = "5.1.3"
 description = "The Reportlab Toolkit"
 optional = false
 python-versions = "<4,>=3.10"
 groups = ["main"]
 files = [
-    {file = "reportlab-5.1.2-py3-none-any.whl", hash = "sha256:8ec602de18aff4db94f3b5846f877e66edbcb42969c4100b2ae5dd69a7f3e84e"},
-    {file = "reportlab-5.1.2.tar.gz", hash = "sha256:2d2785281fc435e39fb33eee7f8c10b10ffee626dad9de360310390aacaf2f38"},
+    {file = "reportlab-5.1.3-py3-none-any.whl", hash = "sha256:1e2f6879aa1c62c329620f2658204a2bf48dd4203d03d2b221b43aa466deb372"},
+    {file = "reportlab-5.1.3.tar.gz", hash = "sha256:8e6a2d0fb4841072f214a147dcc4ea639e8e276f34e9742fbd1028495bd7aa6a"},
 ]
 
 [package.dependencies]
@@ -695,4 +695,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "9d1bf9c2c1bba3bd6de41f76c049faf06b841cc9513f13673be473d40e10b89a"
+content-hash = "9c5549546722e97270596486ae4a5a5ea09578048bd57a41af977094dabe04e8"
